@@ -1,0 +1,21 @@
+{
+  "appStatus": "on",
+  "message": "التطبيق متوقف من قبل زيكو",
+  "announcement": "",
+  "tools": [
+    {
+      "name": "فك حظر واتساب",
+      "emoji": "💚",
+      "desc": "فك حظر الأرقام",
+      "type": "WhatsApp",
+      "enabled": true
+    },
+    {
+      "name": "فك حظر فيسبوك",
+      "emoji": "📘",
+      "desc": "فك حظر الحسابات",
+      "type": "Facebook",
+      "enabled": true
+    }
+  ]
+}
